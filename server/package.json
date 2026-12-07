@@ -6,13 +6,13 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "allure-vitest": "^3.9.0",
+    "allure-vitest": "^3.16.0",
     "vitest": "^4.1.10"
   },
   "dependencies": {
-    "@fastify/cors": "^11.2.0",
+    "@fastify/cors": "^11.4.3",
     "@fastify/static": "^10.1.2",
-    "@fastify/websocket": "^11.2.0",
-    "fastify": "^5.8.5"
+    "@fastify/websocket": "^11.3.8",
+    "fastify": "^5.12.8"
   }
 }
